@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moldura de Apoio — Vanildo Neves</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="eyebrow">#FechadoComEle</span>
+      <div>
+        <h1>Moldura Vanildo Neves</h1>
+        <p class="sub">Monte seu avatar de apoio — Deputado Estadual 70.123</p>
+      </div>
+    </header>
+
+    <div class="stage">
+      <!-- Canvas Panel -->
+      <div class="panel canvas-panel">
+        <div id="canvasHolder">
+          <canvas id="stage-canvas" width="600" height="600"></canvas>
+          <div class="empty-hint" id="emptyHint">
+            Envie sua foto para começar<br>arraste para posicionar
+          </div>
+        </div>
+        <p class="hint-row">
+          Arraste a foto para reposicionar &nbsp;•&nbsp; use o zoom ao lado
+        </p>
+      </div>
+
+      <!-- Controls Panel -->
+      <div class="panel controls-panel">
+        <!-- Photo Upload -->
+        <div class="field">
+          <label for="photoInput">1. Sua foto</label>
+          <button class="upload-btn" id="photoBtn" type="button">Escolher foto</button>
+          <input type="file" id="photoInput" accept="image/*">
+        </div>
+
+        <!-- Zoom Control -->
+        <div class="field">
+          <label for="zoom">2. Zoom da foto</label>
+          <input type="range" id="zoom" min="100" max="300" value="100">
+        </div>
+
+        <!-- Frame Mode Toggle -->
+        <div class="field">
+          <label>3. Moldura</label>
+          <div class="frame-toggle">
+            <button class="toggle-opt active" id="optOfficial">Oficial</button>
+            <button class="toggle-opt" id="optGenerated">Gerado</button>
+            <button class="toggle-opt" id="optCustom">Personalizado</button>
+          </div>
+          <input type="file" id="frameInput" accept="image/*">
+        </div>
+
+        <!-- Generated Frame Options -->
+        <div id="textField" class="field" style="display: none;">
+          <label for="bannerText">Texto do banner</label>
+          <input type="text" id="bannerText" value="EU APOIO VANILDO NEVES" maxlength="50">
+        </div>
+
+        <div id="colorField" class="field" style="display: none;">
+          <label>Cores do frame</label>
+          <div class="swatches">
+            <button class="swatch active" data-scheme="navy" style="background-color: #0B2545;" title="Azul Marinho"></button>
+            <button class="swatch" data-scheme="brick" style="background-color: #A6363C;" title="Vermelho Tijolo"></button>
+            <button class="swatch" data-scheme="gold" style="background-color: #B8860B;" title="Ouro"></button>
+            <button class="swatch" data-scheme="green" style="background-color: #1F6F4A;" title="Verde"></button>
+          </div>
+        </div>
+
+        <!-- Download Button -->
+        <button class="download-btn" id="downloadBtn" disabled>Baixar avatar (PNG)</button>
+      </div>
+    </div>
+
+    <footer>
+      Feito para uso pessoal em redes sociais. Sua foto não sai do seu navegador.
+    </footer>
+  </div>
+
+  <!-- Main Application Script -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

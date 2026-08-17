@@ -1,0 +1,28 @@
+# Version control
+
+## Sistema Operacional
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+## IDE e Editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.env.local
+
+## Desenvolvimento
+node_modules/
+dist/
+build/
+
+## Arquivos de sistema
+*.log
+*.lock
+
+## Compilados
+*.min.js
+*.min.css
